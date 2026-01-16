@@ -1,0 +1,249 @@
+TESLA, INC.
+FORM 10-Q
+For the quarterly period ended September 30, 2024
+Commission File Number: 001-34756
+
+PART I - FINANCIAL INFORMATION
+Item 1. Financial Statements
+
+TESLA, INC.
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(In millions, except per share data)
+(Unaudited)
+
+                                              Three Months Ended          Nine Months Ended
+                                           Sep 30, 2024  Sep 30, 2023  Sep 30, 2024  Sep 30, 2023
+Revenues:
+  Automotive sales                            $18,831       $18,582       $53,823       $57,879
+  Automotive regulatory credits                  $739          $554        $2,070        $1,357
+  Automotive leasing                             $446          $489        $1,191        $1,776
+Total automotive revenues                     $20,016       $19,625       $57,084       $61,012
+Energy generation and storage                  $2,376        $1,559        $7,033        $4,597
+Services and other                             $2,790        $2,166        $7,830        $6,000
+Total revenues                                $25,182       $23,350       $71,947       $71,609
+
+Cost of revenues:
+  Automotive sales                            $15,743       $15,656       $45,959       $48,881
+  Automotive leasing                             $230          $280          $701          $882
+Total automotive cost of revenues             $15,973       $15,936       $46,660       $49,763
+Energy generation and storage                  $1,711        $1,178        $5,118        $3,621
+Services and other                             $2,620        $1,973        $6,848        $4,225
+Total cost of revenues                        $20,304       $19,087       $58,626       $57,609
+Gross profit                                   $4,878        $4,263       $13,321       $14,000
+Gross margin                                     19.4%         18.3%         18.5%         19.6%
+
+Operating expenses:
+  Research and development                     $1,043        $1,161        $3,150        $3,026
+  Selling, general and administrative          $1,226        $1,253        $3,721        $3,509
+Total operating expenses                       $2,269        $2,414        $6,871        $6,535
+Operating income                               $2,609        $1,849        $6,450        $7,465
+Operating margin                                10.4%          7.9%          9.0%         10.4%
+
+Interest income                                  $310          $282          $951          $712
+Interest expense                                ($101)         ($58)        ($270)        ($156)
+Other income (expense), net                      ($37)          $37          ($47)        ($212)
+Income before income taxes                     $2,781        $2,110        $7,084        $7,809
+Provision for income taxes                       $611          $217        $1,420        $1,206
+Net income attributable to common stockholders $2,167        $1,853        $5,600        $6,519
+
+Earnings per share:
+  Basic                                        $0.68         $0.58         $1.76         $2.06
+  Diluted                                      $0.62         $0.53         $1.60         $1.87
+
+Weighted average shares outstanding:
+  Basic                                        3,182         3,174         3,177         3,168
+  Diluted                                      3,495         3,479         3,498         3,478
+
+CONSOLIDATED BALANCE SHEETS
+(In millions)
+                                           Sep 30, 2024   Dec 31, 2023
+ASSETS
+Current assets:
+  Cash and cash equivalents                   $18,050       $16,398
+  Short-term investments                      $15,543       $12,696
+  Accounts receivable, net                     $3,200        $3,073
+  Inventory                                   $13,923       $13,626
+  Prepaid expenses and other current assets    $4,010        $3,388
+Total current assets                          $54,726       $49,181
+
+Operating lease vehicles, net                  $6,116        $5,989
+Solar energy systems, net                      $5,180        $5,422
+Property, plant and equipment, net            $35,344       $29,725
+Operating lease right-of-use assets            $4,592        $4,180
+Goodwill and intangible assets, net              $253          $178
+Other non-current assets                       $6,568        $5,763
+Total assets                                 $112,779      $100,438
+
+LIABILITIES AND STOCKHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                            $12,748       $14,431
+  Accrued liabilities and other               $10,017        $8,981
+  Deferred revenue                             $2,926        $2,864
+  Customer deposits                            $1,062          $878
+  Current portion of debt and finance leases   $2,030        $2,373
+Total current liabilities                     $28,783       $29,527
+
+Long-term debt and finance leases              $3,239        $2,857
+Deferred revenue, net of current portion      $3,214        $2,927
+Other long-term liabilities                    $8,926        $8,153
+Total liabilities                             $44,162       $43,464
+
+Total stockholders equity                     $68,617       $56,974
+Total liabilities and stockholders equity    $112,779      $100,438
+
+VEHICLE DELIVERIES
+(Units)
+                                           Three Months Ended          Nine Months Ended
+                                        Sep 30, 2024  Sep 30, 2023  Sep 30, 2024  Sep 30, 2023
+Model 3/Y                                   439,975       419,074     1,157,599     1,192,032
+Other models (S, X, Cybertruck)              22,915        15,985        80,561        53,349
+Total deliveries                            462,890       435,059     1,238,160     1,245,381
+Total production                            469,796       430,488     1,256,622     1,278,673
+
+AUTOMOTIVE SEGMENT
+
+Automotive revenue was $20.02 billion, up 2 percent year-over-year. Key factors:
+
+Vehicle Deliveries:
+- Total deliveries of 462,890 units, up 6 percent year-over-year
+- Model 3/Y accounted for 95 percent of deliveries
+- Cybertruck deliveries ramping, achieved 22,915 other model deliveries
+- Average selling price declined due to pricing actions and mix
+
+Automotive Gross Margin:
+- Automotive gross margin of 17.1 percent (excluding regulatory credits)
+- Improvement from Q2 2024 due to:
+  - Lower raw material costs
+  - Manufacturing efficiency gains
+  - Cost reductions in logistics
+  - Cybertruck achieving positive gross margin
+
+Cybertruck Update:
+- Production ramping at Texas Gigafactory
+- Achieved positive gross margin for first time in Q3 2024
+- Foundation Series deliveries continuing
+- Waiting list of approximately 2 million reservations
+- Range variants being introduced
+
+Regulatory Credits:
+- Regulatory credit revenue of $739 million
+- Primarily from zero-emission vehicle credits in California and Europe
+- Electric vehicle adoption by competitors reducing long-term credit opportunity
+
+ENERGY GENERATION AND STORAGE
+
+Energy revenue was $2.38 billion, up 52 percent year-over-year, driven by Megapack deployments.
+
+Energy Storage Deployments:
+- 6.9 GWh deployed in Q3 2024, up 73 percent year-over-year
+- Megapack utility-scale storage driving growth
+- Powerwall residential demand strong
+
+Energy Gross Margin:
+- Energy segment gross margin improved to over 30 percent
+- Scale benefits from Lathrop Megafactory
+- Supply chain optimization
+
+Lathrop Megapack Factory:
+- 40 GWh annual production capacity
+- Largest battery manufacturing facility globally
+- Ramping production to meet demand
+- Additional capacity being planned
+
+Shanghai Megafactory:
+- Construction progressing
+- Targeting production start in 2025
+- Will serve Asia-Pacific market
+
+FULL SELF-DRIVING (FSD) AND AUTONOMY
+
+FSD Progress:
+- FSD (Supervised) Version 12.5 deployed with end-to-end neural network
+- Over 1.6 billion miles driven with FSD
+- Cumulative deferred FSD revenue: approximately $3.5 billion
+- FSD subscription and transfer options expanding addressable market
+
+AI Training Infrastructure:
+Tesla operates one of the largest AI training clusters outside of hyperscalers:
+
+NVIDIA GPU Investment:
+- Significant deployment of NVIDIA H100 GPUs for FSD training
+- Targeting 300,000+ NVIDIA GPU capacity
+- Multi-billion dollar AI infrastructure investment
+- Training compute for vision neural networks
+
+Dojo Supercomputer:
+- Custom D1 chips designed in-house
+- Exaflop-scale training capacity target
+- Complement to NVIDIA GPU infrastructure
+- Video data processing and labeling
+
+FSD Training Data:
+- Fleet of millions of vehicles collecting real-world data
+- Over 160 billion miles of real-world driving data available
+- Proprietary data labeling and curation pipeline
+- Competitive moat from data scale
+
+Robotaxi Development:
+- We, Robot event held October 10, 2024
+- Cybercab robotaxi unveiled with sub-$30,000 target price
+- No steering wheel or pedals design
+- Production expected to begin 2026
+- Dedicated robotaxi manufacturing planned
+
+OPTIMUS HUMANOID ROBOT
+
+Development Progress:
+- Optimus robots performing autonomous tasks in factory
+- Walking, object manipulation demonstrated
+- AI trained on human motion capture data
+- Production pilot expected 2025
+
+Market Opportunity:
+- Addressable market potentially exceeding automotive
+- Factory automation initial application
+- Consumer/home assistance longer-term
+- Target price eventually below $20,000
+
+FINANCIAL POSITION
+
+Cash and Investments:
+- Cash and short-term investments: $33.6 billion
+- Cash increased $6.5 billion year-over-year
+- Strong free cash flow generation
+
+Debt Position:
+- Total debt and finance leases: $5.3 billion
+- Net cash position: $28.3 billion
+
+Q3 2024 Cash Flow:
+- Operating cash flow: $6.3 billion
+- Capital expenditures: $2.7 billion (excluding finance leases)
+- Free cash flow: $2.7 billion
+
+Capital Allocation:
+- Investing in AI infrastructure (NVIDIA GPUs, Dojo)
+- Energy storage manufacturing expansion
+- Robotaxi production preparation
+- Optimus development
+
+OUTLOOK AND GUIDANCE
+
+2024 Full Year:
+- Vehicle deliveries expected roughly flat year-over-year
+- Energy storage deployments expected to more than double
+- Operating margin under pressure from pricing
+- Free cash flow positive
+
+2025-2026 Strategic Priorities:
+- More affordable vehicle production starting H1 2025
+- Robotaxi production beginning 2026
+- Optimus pilot production 2025
+- Energy business scaling globally
+- FSD regulatory approval progress
+
+Long-term Vision:
+- Autonomy as primary value driver
+- Energy becoming major profit contributor
+- Optimus potential to exceed automotive
+- AI and robotics technology leadership

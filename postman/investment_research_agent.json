@@ -1,0 +1,328 @@
+{
+  "info": {
+    "name": "Investment Research Agent API",
+    "description": "API collection for the Investment Research Agent - an AI-powered investment research assistant using Amazon Bedrock",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "System",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/health",
+              "host": ["{{baseUrl}}"],
+              "path": ["health"]
+            },
+            "description": "Check the health status of the API and its components"
+          },
+          "response": []
+        },
+        {
+          "name": "API Documentation",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/docs",
+              "host": ["{{baseUrl}}"],
+              "path": ["docs"]
+            },
+            "description": "Access the interactive API documentation (Swagger UI)"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Research",
+      "item": [
+        {
+          "name": "Analyze - NVIDIA Earnings",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"Analyze NVIDIA's Q3 earnings report. Compare revenue growth with AMD and Intel. Provide any information on top companies that are using NVIDIA GPUs (and revenue from them), competitive threats to NVIDIA. Summarize recent news sentiment and provide a risk assessment based on current market conditions.\",\n  \"include_market_data\": true,\n  \"include_news\": true,\n  \"include_documents\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/analyze",
+              "host": ["{{baseUrl}}"],
+              "path": ["analyze"]
+            },
+            "description": "Comprehensive analysis of NVIDIA's Q3 earnings with competitive comparison"
+          },
+          "response": []
+        },
+        {
+          "name": "Analyze - AMD vs Intel",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"Compare AMD and Intel's position in the data center market. What are their respective strengths in AI accelerators and server CPUs? Include recent financial performance and market share trends.\",\n  \"include_market_data\": true,\n  \"include_news\": true,\n  \"include_documents\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/analyze",
+              "host": ["{{baseUrl}}"],
+              "path": ["analyze"]
+            },
+            "description": "Comparative analysis of AMD and Intel in the data center market"
+          },
+          "response": []
+        },
+        {
+          "name": "Analyze - AI Infrastructure Investments",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"What are the AI infrastructure investments being made by major tech companies like Microsoft and Tesla? How much are they spending on NVIDIA GPUs and what are the implications for NVIDIA's revenue?\",\n  \"include_market_data\": true,\n  \"include_news\": true,\n  \"include_documents\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/analyze",
+              "host": ["{{baseUrl}}"],
+              "path": ["analyze"]
+            },
+            "description": "Analysis of AI infrastructure investments by major tech companies"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "item": [
+        {
+          "name": "Get Market Data - NVDA",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ticker\": \"NVDA\",\n  \"include_history\": true,\n  \"include_financials\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/market-data",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "market-data"]
+            },
+            "description": "Get real-time market data for NVIDIA"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Market Data - AMD",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ticker\": \"AMD\",\n  \"include_history\": true,\n  \"include_financials\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/market-data",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "market-data"]
+            },
+            "description": "Get real-time market data for AMD"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Market Data - INTC",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ticker\": \"INTC\",\n  \"include_history\": true,\n  \"include_financials\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/market-data",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "market-data"]
+            },
+            "description": "Get real-time market data for Intel"
+          },
+          "response": []
+        },
+        {
+          "name": "Search News - NVIDIA",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"NVIDIA earnings GPU AI\",\n  \"days_back\": 7,\n  \"max_results\": 10\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/news-search",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "news-search"]
+            },
+            "description": "Search for recent news about NVIDIA"
+          },
+          "response": []
+        },
+        {
+          "name": "Search News - Semiconductor Industry",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"semiconductor AI chip market\",\n  \"days_back\": 14,\n  \"max_results\": 15\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/news-search",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "news-search"]
+            },
+            "description": "Search for semiconductor industry news"
+          },
+          "response": []
+        },
+        {
+          "name": "Query Knowledge Base - NVIDIA Revenue",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"NVIDIA Q3 2024 revenue breakdown data center gaming\",\n  \"company_filter\": \"NVDA\",\n  \"document_type\": \"all\",\n  \"top_k\": 5\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/document-search",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "document-search"]
+            },
+            "description": "Search the knowledge base for NVIDIA revenue information"
+          },
+          "response": []
+        },
+        {
+          "name": "Query Knowledge Base - Competitive Analysis",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"competitive threats AI accelerator market share\",\n  \"document_type\": \"all\",\n  \"top_k\": 10\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/tools/document-search",
+              "host": ["{{baseUrl}}"],
+              "path": ["tools", "document-search"]
+            },
+            "description": "Search the knowledge base for competitive analysis"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Initialize Knowledge Base",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/admin/initialize-kb?documents_dir=./sample_documents",
+              "host": ["{{baseUrl}}"],
+              "path": ["admin", "initialize-kb"],
+              "query": [
+                {
+                  "key": "documents_dir",
+                  "value": "./sample_documents"
+                }
+              ]
+            },
+            "description": "Initialize or reload the knowledge base from sample documents"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Knowledge Base Stats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/admin/kb-stats",
+              "host": ["{{baseUrl}}"],
+              "path": ["admin", "kb-stats"]
+            },
+            "description": "Get statistics about the knowledge base"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

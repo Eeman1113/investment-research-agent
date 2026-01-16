@@ -1,0 +1,172 @@
+NVIDIA CORPORATION
+FORM 10-Q
+For the quarterly period ended October 27, 2024
+Commission File Number: 0-23985
+
+PART I - FINANCIAL INFORMATION
+Item 1. Financial Statements
+
+NVIDIA CORPORATION AND SUBSIDIARIES
+CONDENSED CONSOLIDATED STATEMENTS OF INCOME
+(In millions, except per share data)
+(Unaudited)
+
+                                              Three Months Ended          Nine Months Ended
+                                           Oct 27, 2024  Oct 29, 2023  Oct 27, 2024  Oct 29, 2023
+Revenue                                       $35,082       $18,120       $91,166       $38,819
+Cost of revenue                                $8,771        $5,622       $22,792       $12,884
+Gross profit                                  $26,311       $12,498       $68,374       $25,935
+Operating expenses
+  Research and development                     $3,090        $2,294        $8,590        $6,516
+  Sales, general and administrative            $1,014          $740        $2,819        $2,138
+Total operating expenses                       $4,104        $3,034       $11,409        $8,654
+Operating income                              $22,207        $9,464       $56,965       $17,281
+Interest income                                  $472          $234        $1,275          $572
+Interest expense                                 ($61)         ($63)        ($185)        ($194)
+Other, net                                        $56          ($28)         $227          ($35)
+Other income (expense), net                      $467          $143        $1,317          $343
+Income before income tax                      $22,674        $9,607       $58,282       $17,624
+Income tax expense                             $2,947        $1,279        $7,592        $2,237
+Net income                                    $19,727        $8,328       $50,690       $15,387
+
+Net income per share:
+  Basic                                         $0.81         $0.34         $2.08         $0.63
+  Diluted                                       $0.78         $0.33         $2.00         $0.61
+
+Weighted average shares used in per share computation:
+  Basic                                        24,358        24,490        24,378        24,530
+  Diluted                                      25,205        25,233        25,318        25,267
+
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(In millions)
+                                           Oct 27, 2024   Jan 28, 2024
+ASSETS
+Current assets:
+  Cash and cash equivalents                    $9,107        $7,280
+  Marketable securities                       $29,485       $18,704
+  Accounts receivable, net                    $17,693        $9,999
+  Inventories                                  $7,654        $5,282
+  Prepaid expenses and other current assets    $4,026        $3,080
+Total current assets                          $67,965       $44,345
+Property and equipment, net                    $5,343        $3,914
+Operating lease assets                         $1,750        $1,346
+Goodwill                                       $4,453        $4,430
+Intangible assets, net                           $677          $866
+Deferred income tax assets                    $11,211        $6,081
+Other assets                                   $5,756        $4,500
+Total assets                                  $97,155       $65,482
+
+LIABILITIES AND SHAREHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                             $5,353        $2,699
+  Accrued and other current liabilities       $11,168        $6,682
+  Short-term debt                              $1,249        $1,250
+Total current liabilities                     $17,770       $10,631
+Long-term debt                                 $8,462        $8,459
+Long-term operating lease liabilities          $1,490        $1,119
+Other long-term liabilities                    $3,356        $2,541
+Total liabilities                             $31,078       $22,750
+Total shareholders equity                     $66,077       $42,732
+Total liabilities and shareholders equity     $97,155       $65,482
+
+REVENUE BY REPORTABLE SEGMENTS
+(In millions)
+                                           Three Months Ended          Nine Months Ended
+                                        Oct 27, 2024  Oct 29, 2023  Oct 27, 2024  Oct 29, 2023
+Data Center                                $30,770       $14,514       $79,690       $28,481
+Gaming                                      $3,279        $2,856        $8,754        $6,928
+Professional Visualization                    $486          $416        $1,353        $1,083
+Automotive                                    $449          $261        $1,136          $896
+OEM and Other                                  $98           $73          $233          $431
+Total                                      $35,082       $18,120       $91,166       $38,819
+
+DATA CENTER SEGMENT DETAILS
+
+Data Center revenue was $30.77 billion, up 112 percent from a year ago and up 17 percent sequentially. The year-on-year growth reflects strong demand for the NVIDIA Hopper GPU computing platform for training and inference of large language models, recommendation engines, and generative AI applications.
+
+Revenue from cloud service providers represented approximately 50 percent of Data Center revenue. Major hyperscalers continue to scale their AI infrastructure investments significantly. Top customers contributing to Data Center revenue include:
+
+Microsoft: NVIDIA largest individual customer. Microsoft deploys H100 and H200 GPUs extensively for Azure AI services, Azure OpenAI Service (partnership with OpenAI), Microsoft 365 Copilot, GitHub Copilot, and Bing AI. Microsoft has committed to multi-billion dollar GPU procurement.
+
+Meta Platforms: Major deployment for training Llama family of large language models. Meta uses NVIDIA GPUs for AI-powered content recommendations across Facebook, Instagram, and WhatsApp. Research AI workloads for Reality Labs.
+
+Amazon Web Services: Significant deployment for EC2 P5 instances (H100), SageMaker AI services, and Amazon internal AI applications including Alexa, product recommendations, and logistics optimization. Also using for Amazon Q enterprise AI.
+
+Google Cloud Platform: Deploys NVIDIA GPUs as alternative to proprietary TPUs for certain customer workloads. Used for Vertex AI platform and Google Workspace AI features.
+
+Oracle Cloud Infrastructure: Fastest growing major cloud provider for GPU infrastructure. OCI GPU clusters used by enterprises requiring dedicated AI compute.
+
+Tesla: Major customer for Full Self-Driving (FSD) neural network training. Tesla operates one of the largest NVIDIA GPU clusters outside of hyperscalers for autonomous vehicle AI development.
+
+Enterprise customers and consumer internet companies contributed approximately 50 percent of Data Center revenue. Strong adoption across industries:
+
+- Automotive: BMW, Mercedes-Benz, and other OEMs for autonomous driving development
+- Healthcare: Drug discovery at major pharmaceutical companies, medical imaging AI
+- Financial Services: JPMorgan, Goldman Sachs for trading algorithms and risk modeling
+- Telecommunications: AT&T, Verizon for network optimization and customer service AI
+
+NVIDIA Blackwell Architecture:
+Blackwell GPU production ramp commenced in Q3 FY2025. Key specifications:
+- 208 billion transistors manufactured on TSMC 4NP custom process
+- Second-generation Transformer Engine with FP4 precision support
+- Fifth-generation NVLink with 1.8TB/s GPU-to-GPU bandwidth
+- Up to 192GB HBM3e memory configuration
+- 4x faster training and 30x faster inference compared to Hopper for LLMs
+
+Customer demand for Blackwell significantly exceeds supply. Production is ramping to meet customer commitments. All major cloud providers have announced Blackwell-based instance availability planned for Q1 2025.
+
+NVIDIA AI Enterprise software platform adoption increased to over 600 enterprise customers.
+
+GAMING SEGMENT
+
+Gaming revenue was $3.28 billion, up 15 percent from a year ago and up 14 percent sequentially. Growth driven by GeForce RTX 40 Series GPU sales based on Ada Lovelace architecture, partially offset by lower console SoC revenue as the current console cycle matures.
+
+PROFESSIONAL VISUALIZATION SEGMENT
+
+Professional Visualization revenue was $486 million, up 17 percent from a year ago. Growth driven by desktop and mobile workstation GPU sales for CAD, content creation, and AI-assisted design workflows.
+
+AUTOMOTIVE SEGMENT
+
+Automotive revenue was $449 million, up 72 percent from a year ago. Growth reflects revenue from self-driving platforms (NVIDIA DRIVE) and AI cockpit solutions deployed by automotive OEMs globally.
+
+GROSS MARGIN ANALYSIS
+
+GAAP gross margin was 74.99 percent for Q3 FY2025, compared to 68.99 percent for Q3 FY2024. The 600 basis point improvement primarily reflects favorable product mix shift toward higher-margin Data Center products, particularly Hopper architecture GPUs which command premium pricing.
+
+LIQUIDITY AND CAPITAL RESOURCES
+
+Cash, cash equivalents, and marketable securities: $38.5 billion as of October 27, 2024
+Operating cash flow Q3 FY2025: $17.6 billion
+
+During the first nine months of fiscal 2025:
+- Share repurchases: $25.1 billion
+- Cash dividends paid: $589 million
+
+In August 2024, the Board of Directors authorized an additional $50.0 billion for share repurchases without expiration, reflecting confidence in long-term business outlook.
+
+COMPETITIVE LANDSCAPE AND RISK FACTORS
+
+Export Restrictions:
+U.S. government export controls on advanced semiconductors to China continue to impact business. Sales of Data Center products to certain regions are restricted. Estimated annual revenue impact: over $5 billion.
+
+Competition:
+- AMD Instinct MI300X: Gaining traction in cloud deployments with 192GB HBM3 memory
+- Intel Gaudi 3: Targeting inference workloads at lower price points
+- Google TPU v5: Custom silicon for internal workloads and cloud customers
+- Amazon Trainium/Inferentia: Purpose-built for AWS ML services
+- Microsoft Maia: Custom AI accelerator for Azure (announced)
+
+Customer Concentration:
+One customer (Microsoft) represented over 10 percent of total revenue in Q3 FY2025.
+
+Supply Chain:
+All advanced GPUs manufactured by Taiwan Semiconductor Manufacturing Company (TSMC). Advanced packaging capacity remains constrained. CoWoS (Chip on Wafer on Substrate) capacity critical for Hopper and Blackwell production.
+
+OUTLOOK
+
+For the fourth quarter of fiscal 2025, NVIDIA expects:
+- Revenue of $37.5 billion, plus or minus 2 percent
+- GAAP gross margin of 73.0 percent, plus or minus 50 basis points
+- GAAP operating expenses of approximately $4.8 billion
+
+Blackwell ramp expected to contribute increasingly to revenue through fiscal 2026.

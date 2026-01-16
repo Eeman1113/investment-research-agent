@@ -1,0 +1,215 @@
+ADVANCED MICRO DEVICES, INC.
+FORM 10-Q
+For the quarterly period ended September 28, 2024
+Commission File Number: 001-07882
+
+PART I - FINANCIAL INFORMATION
+Item 1. Financial Statements
+
+ADVANCED MICRO DEVICES, INC.
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(In millions, except per share amounts)
+(Unaudited)
+
+                                              Three Months Ended          Nine Months Ended
+                                           Sep 28, 2024  Sep 30, 2023  Sep 28, 2024  Sep 30, 2023
+Net revenue                                    $6,819        $5,800       $18,891       $16,455
+Cost of sales                                  $3,444        $3,213        $9,704        $9,364
+Gross profit                                   $3,375        $2,587        $9,187        $7,091
+Gross margin                                     49.5%         44.6%         48.6%         43.1%
+
+Research and development                       $1,636        $1,507        $4,749        $4,360
+Marketing, general and administrative            $604          $578        $1,756        $1,724
+Amortization of acquired intangible assets       $197          $197          $591          $590
+Licensing gain                                     $0          ($23)           $0          ($43)
+Operating income                                 $938          $328        $2,091          $460
+Operating margin                                 13.8%          5.7%         11.1%          2.8%
+
+Interest expense                                 ($24)         ($23)         ($77)         ($72)
+Other income (expense), net                       $57           $10          $134           $80
+Income before income taxes                       $971          $315        $2,148          $468
+Income tax expense (benefit)                     $194           $61          $418            $5
+Net income                                       $777          $254        $1,730          $463
+
+Earnings per share:
+  Basic                                         $0.48         $0.16         $1.07         $0.29
+  Diluted                                       $0.47         $0.16         $1.06         $0.29
+
+Shares used in per share calculation:
+  Basic                                         1,625         1,612         1,622         1,611
+  Diluted                                       1,639         1,622         1,636         1,620
+
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(In millions)
+                                           Sep 28, 2024   Dec 30, 2023
+ASSETS
+Current assets:
+  Cash and cash equivalents                    $4,549        $3,933
+  Short-term investments                       $1,272        $1,840
+  Accounts receivable, net                     $5,077        $5,376
+  Inventories                                  $4,983        $4,351
+  Prepaid expenses and other current assets      $975        $1,259
+Total current assets                          $16,856       $16,759
+
+Property and equipment, net                    $1,630        $1,589
+Operating lease right-of-use assets              $587          $633
+Goodwill                                      $24,262       $24,262
+Acquisition-related intangibles, net           $6,071        $6,662
+Investment: equity method                        $108          $100
+Deferred tax assets                            $1,040          $744
+Other non-current assets                       $2,952        $2,729
+Total assets                                  $53,506       $53,478
+
+LIABILITIES AND STOCKHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                             $2,090        $2,055
+  Accrued liabilities                          $3,889        $4,139
+  Current portion of long-term debt              $751            $0
+  Other current liabilities                      $482          $463
+Total current liabilities                      $7,212        $6,657
+
+Long-term debt                                   $996        $1,719
+Long-term operating lease liabilities            $477          $535
+Deferred tax liabilities                         $283          $404
+Other long-term liabilities                    $1,988        $2,049
+Total liabilities                             $10,956       $11,364
+
+Total stockholders equity                     $42,550       $42,114
+Total liabilities and stockholders equity     $53,506       $53,478
+
+REVENUE BY SEGMENT
+(In millions)
+                                           Three Months Ended          Nine Months Ended
+                                        Sep 28, 2024  Sep 30, 2023  Sep 28, 2024  Sep 30, 2023
+Data Center                                 $3,549        $1,598        $8,720        $4,214
+Client                                      $1,881        $1,453        $4,927        $3,190
+Gaming                                        $462        $1,506        $1,969        $5,029
+Embedded                                      $927        $1,243        $3,275        $4,022
+Total net revenue                           $6,819        $5,800       $18,891       $16,455
+
+DATA CENTER SEGMENT
+
+Data Center revenue was $3.55 billion, up 122 percent year-over-year and up 25 percent sequentially, driven by strong demand for AMD Instinct MI300X accelerators and 4th Gen AMD EPYC processors.
+
+AMD Instinct MI300X Accelerators:
+The MI300X achieved record quarterly revenue, exceeding $1.5 billion for the first time. Key developments include:
+
+Cloud Provider Deployments:
+- Microsoft Azure: Deploying MI300X for Azure AI infrastructure, offering ND MI300X v5 series VMs
+- Google Cloud: Announced MI300X availability for Google Cloud customers
+- Oracle Cloud Infrastructure: Production deployment of MI300X clusters
+- IBM Cloud: Partnership for enterprise AI workloads
+
+Enterprise and AI Company Adoption:
+- Meta Platforms: Selected MI300X for Llama model training infrastructure
+- Major financial institutions deploying for quantitative trading
+- Life sciences companies using for drug discovery AI
+
+MI300X Technical Advantages:
+- 192GB HBM3 memory (50 percent more than NVIDIA H100)
+- 5.3TB/s memory bandwidth
+- Strong performance for large language model inference due to memory capacity
+- ROCm 6.0 software stack with improved PyTorch and JAX support
+
+MI300 Series Roadmap:
+- MI325X: Announced for Q4 2024 with HBM3E memory upgrade to 256GB
+- MI350 (CDNA 4 architecture): Expected 2025 with significant performance improvements
+- MI400 (CDNA Next): In development for 2026
+
+AMD EPYC Server Processors:
+4th Gen EPYC (Genoa) continued strong growth in cloud and enterprise:
+- Cloud instances: Over 100 instance types across AWS, Azure, Google Cloud, Oracle
+- Enterprise adoption increasing for virtualization, database, and HPC workloads
+- Market share estimated at 23-25 percent in x86 server processors
+
+5th Gen EPYC (Turin):
+- Launched in Q3 2024 with Zen 5 architecture
+- Up to 192 cores per socket
+- Performance leadership in cloud and enterprise workloads
+- Early customer adoption from major cloud providers
+
+CLIENT SEGMENT
+
+Client revenue was $1.88 billion, up 29 percent year-over-year, driven by strong demand for Ryzen mobile processors.
+
+Key Developments:
+- Ryzen AI 300 series launched for AI PC market with integrated NPU
+- Record notebook processor revenue share
+- Ryzen 9000 series desktop refresh based on Zen 5
+- AMD share gains in premium notebook segment
+
+AI PC Opportunity:
+- Ryzen AI processors with dedicated NPU delivering up to 50 TOPS
+- Microsoft Copilot Plus PC certification for Ryzen AI
+- Growing OEM adoption: HP, Lenovo, ASUS, Acer partnerships
+
+GAMING SEGMENT
+
+Gaming revenue was $462 million, down 69 percent year-over-year, primarily due to lower semi-custom SoC revenue as current console cycle matures.
+
+PlayStation and Xbox console SoC revenue declining as generation ages. Sony PS5 and Microsoft Xbox Series X/S approaching mid-cycle. No significant console refresh expected until 2026 or later.
+
+Discrete GPU (Radeon) revenue remained stable with focus on mainstream and enthusiast segments.
+
+EMBEDDED SEGMENT
+
+Embedded revenue was $927 million, down 25 percent year-over-year, reflecting continued inventory normalization in industrial and communications end markets.
+
+Bright spots include automotive embedded growth and data center networking expansion. Xilinx integration continues with combined product roadmap execution.
+
+COMPETITIVE POSITION
+
+Data Center AI Accelerators:
+AMD competes primarily with NVIDIA in the AI accelerator market. While NVIDIA maintains approximately 80 percent market share, AMD has achieved meaningful traction:
+
+AMD Advantages:
+- Memory capacity leadership with 192GB HBM3 (MI300X)
+- Competitive total cost of ownership for inference workloads
+- Open-source ROCm software stack
+- Strong price-performance positioning
+
+Competitive Challenges:
+- NVIDIA CUDA ecosystem dominance with 4 million+ developers
+- NVIDIA full-stack optimization (hardware + software + services)
+- Customer installed base and training workflow integration
+- NVIDIA Blackwell architecture launching with significant performance gains
+
+Server CPU Market:
+- Intel Xeon remains largest competitor with approximately 75 percent share
+- AMD EPYC gaining share consistently over past 5 years
+- ARM-based alternatives (AWS Graviton, Ampere) growing in cloud
+- Intel Xeon 6 launch represents competitive refresh
+
+STRATEGIC INITIATIVES
+
+Acquisitions Completed:
+- Silo AI: Largest private AI lab in Europe, enhancing AI software capabilities
+- ZT Systems: $4.9 billion acquisition announced (pending regulatory approval) for data center systems expertise
+
+AI Software Investment:
+- ROCm platform development accelerated
+- PyTorch and JAX optimization ongoing
+- Enterprise software partnerships expanding
+
+FINANCIAL POSITION
+
+Cash and short-term investments: $5.8 billion
+Total debt: $1.7 billion
+Net cash position: $4.1 billion
+
+Q3 2024 Cash Flow:
+- Operating cash flow: $628 million
+- Free cash flow: $496 million
+- Capital expenditures: $132 million
+
+GUIDANCE
+
+Q4 2024 Outlook:
+- Revenue approximately $7.5 billion, plus or minus $300 million
+- Non-GAAP gross margin approximately 54 percent
+- Non-GAAP operating expenses approximately $2.05 billion
+
+Full Year 2024:
+- Data Center GPU revenue expected to exceed $5 billion (raised from prior $4.5 billion guidance)
+- Total revenue expected approximately $25.5 billion
+- Continued Data Center growth momentum expected into 2025

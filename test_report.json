@@ -1,0 +1,121 @@
+{
+  "timestamp": "2026-01-16T15:01:36.815934",
+  "summary": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "success_rate": 100.0
+  },
+  "results": [
+    {
+      "test": "Health Endpoint",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:08.302055",
+      "details": {
+        "status_code": 200,
+        "response": {
+          "status": "healthy",
+          "timestamp": "2026-01-16T15:01:08.300045",
+          "version": "1.0.0",
+          "components": {
+            "agent": "healthy",
+            "bedrock": "healthy",
+            "model": "amazon.nova-pro-v1:0",
+            "tools": {
+              "get_market_data": "registered",
+              "search_news": "registered",
+              "query_knowledge_base": "registered"
+            }
+          }
+        }
+      }
+    },
+    {
+      "test": "Market Data Endpoint",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:09.479385",
+      "details": {
+        "status_code": 200,
+        "ticker": "NVDA",
+        "price": 187.05,
+        "market_cap": 4554106601472
+      }
+    },
+    {
+      "test": "News Search Endpoint",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:12.684492",
+      "details": {
+        "status_code": 200,
+        "total_results": 5,
+        "sentiment": "positive"
+      }
+    },
+    {
+      "test": "Document Search Endpoint",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:12.700781",
+      "details": {
+        "status_code": 200,
+        "total_results": 3,
+        "top_result_source": "nvda_10q_q3_2024.txt"
+      }
+    },
+    {
+      "test": "Multiple Tickers Test",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:13.855058",
+      "details": {
+        "NVDA": {
+          "price": 187.05,
+          "change_pct": 2.13
+        },
+        "AMD": {
+          "price": 227.92,
+          "change_pct": 1.93
+        },
+        "INTC": {
+          "price": 48.32,
+          "change_pct": -0.82
+        }
+      }
+    },
+    {
+      "test": "Analyze Endpoint (Simple)",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:18.284159",
+      "details": {
+        "status_code": 200,
+        "analysis_length": 525,
+        "sources_used": [
+          "get_market_data"
+        ],
+        "tool_calls": 1,
+        "tokens_used": {
+          "input": 4636,
+          "output": 196
+        },
+        "processing_time": 4.42
+      }
+    },
+    {
+      "test": "Analyze Endpoint (Comprehensive)",
+      "passed": true,
+      "timestamp": "2026-01-16T15:01:36.814704",
+      "details": {
+        "status_code": 200,
+        "analysis_length": 2732,
+        "sources_used": [
+          "search_news",
+          "get_market_data"
+        ],
+        "tool_calls": 2,
+        "tokens_used": {
+          "input": 8179,
+          "output": 916
+        },
+        "processing_time": 18.53
+      }
+    }
+  ]
+}

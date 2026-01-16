@@ -1,0 +1,241 @@
+INTEL CORPORATION
+FORM 10-Q
+For the quarterly period ended September 28, 2024
+Commission File Number: 000-06217
+
+PART I - FINANCIAL INFORMATION
+Item 1. Financial Statements
+
+INTEL CORPORATION
+CONSOLIDATED CONDENSED STATEMENTS OF INCOME
+(In millions, except per share amounts)
+(Unaudited)
+
+                                              Three Months Ended          Nine Months Ended
+                                           Sep 28, 2024  Sep 30, 2023  Sep 28, 2024  Sep 30, 2023
+Net revenue                                   $13,284       $14,158       $38,826       $38,819
+Cost of sales                                  $9,138        $8,083       $25,149       $23,481
+Gross profit                                   $4,146        $6,075       $13,677       $15,338
+Gross margin                                     31.2%         42.9%         35.2%         39.5%
+
+Research and development                       $4,082        $4,034       $12,288       $12,119
+Marketing, general and administrative          $1,328        $1,365        $3,897        $4,091
+Restructuring and other charges                $2,830          $160        $3,118          $390
+Operating income (loss)                       ($4,094)         $516       ($5,626)      ($1,262)
+Operating margin                               (30.8%)          3.6%        (14.5%)        (3.3%)
+
+Gains (losses) on equity investments, net       ($147)         ($70)        ($158)        ($209)
+Interest and other, net                          $258           $38          $380          $109
+Income (loss) before taxes                    ($3,983)         $484       ($5,404)      ($1,362)
+Provision for (benefit from) taxes              ($465)        ($129)        ($662)        ($375)
+Net income (loss)                             ($3,518)         $613       ($4,742)        ($987)
+
+Earnings (loss) per share:
+  Basic                                        ($0.82)        $0.14        ($1.11)       ($0.23)
+  Diluted                                      ($0.82)        $0.14        ($1.11)       ($0.23)
+
+Weighted average shares outstanding:
+  Basic                                         4,286         4,235         4,268         4,225
+  Diluted                                       4,286         4,300         4,268         4,225
+
+CONSOLIDATED CONDENSED BALANCE SHEETS
+(In millions)
+                                           Sep 28, 2024   Dec 30, 2023
+ASSETS
+Current assets:
+  Cash and cash equivalents                   $10,378       $21,080
+  Short-term investments                      $13,741       $17,955
+  Accounts receivable, net                     $3,294        $3,402
+  Inventories                                 $11,240       $11,127
+  Other current assets                         $3,762        $3,006
+Total current assets                          $42,415       $56,570
+
+Property, plant and equipment, net            $96,980       $96,647
+Equity investments                             $4,919        $5,829
+Goodwill                                      $27,291       $27,591
+Identified intangible assets, net             $4,105        $4,589
+Other long-term assets                        $15,893       $15,877
+Total assets                                 $191,603      $207,103
+
+LIABILITIES AND STOCKHOLDERS EQUITY
+Current liabilities:
+  Short-term debt                              $3,278        $2,288
+  Accounts payable                             $6,649        $8,578
+  Accrued compensation and benefits            $2,679        $3,655
+  Other accrued liabilities                   $12,741       $12,425
+Total current liabilities                     $25,347       $26,946
+
+Long-term debt                                $48,762       $46,978
+Other long-term liabilities                    $6,983        $7,174
+Total liabilities                             $81,092       $81,098
+
+Total stockholders equity                    $110,511      $126,005
+Total liabilities and stockholders equity    $191,603      $207,103
+
+REVENUE BY SEGMENT
+(In millions)
+                                           Three Months Ended          Nine Months Ended
+                                        Sep 28, 2024  Sep 30, 2023  Sep 28, 2024  Sep 30, 2023
+Intel Products:
+  Client Computing Group                    $7,326        $7,873       $21,787       $20,901
+  Data Center and AI                        $3,349        $3,075        $9,409        $9,503
+  Network and Edge                          $1,512        $1,580        $4,289        $4,618
+  Mobileye                                    $485          $530        $1,313        $1,519
+Intel Foundry                               $4,352        $4,832       $13,179       $13,685
+All Other                                     $187          $313          $523        $1,008
+Intersegment eliminations                  ($3,927)      ($4,045)     ($11,674)     ($12,415)
+Total net revenue                          $13,284       $14,158       $38,826       $38,819
+
+CLIENT COMPUTING GROUP (CCG)
+
+CCG revenue was $7.33 billion, down 7 percent year-over-year. The decline reflects:
+- Continued challenging PC market conditions
+- Competitive pressure from AMD Ryzen processors
+- Transition to next-generation Core Ultra processors
+
+Core Ultra (Meteor Lake) processors ramped throughout 2024 for AI PC market:
+- Integrated NPU delivering up to 34 TOPS for AI workloads
+- Energy efficiency improvements for thin notebooks
+- Over 80 AI-enabled laptop designs shipping with Core Ultra
+
+Client segment faces ongoing share losses to AMD and emerging ARM-based competition from Qualcomm Snapdragon X series processors in Windows laptops.
+
+DATA CENTER AND AI (DCAI)
+
+DCAI revenue was $3.35 billion, up 9 percent year-over-year, primarily driven by growth in AI accelerator products.
+
+Xeon Processor Business:
+- 4th Gen Xeon Scalable (Sapphire Rapids) remained primary revenue driver
+- 5th Gen Xeon (Emerald Rapids) adoption ramping in cloud
+- Xeon 6 with E-cores and P-cores launched in Q3 2024
+- Server processor market share estimated at approximately 75 percent (down from 90+ percent historically)
+- AMD EPYC continues to gain share, now at 23-25 percent
+
+AI Accelerator Products (Gaudi):
+- Gaudi 2 accelerator revenue grew significantly year-over-year
+- Gaudi 3 launched with competitive positioning against NVIDIA H100
+- Limited customer adoption compared to NVIDIA and AMD
+- Focus on inference workloads where price-performance is competitive
+
+AI Market Position:
+Intel faces significant challenges in AI accelerator market where NVIDIA dominates:
+- NVIDIA estimated at 80+ percent market share
+- AMD MI300X gaining traction
+- Intel Gaudi adoption limited to specific inference use cases
+- Custom silicon from hyperscalers (Google TPU, Amazon Trainium) competitive
+
+NETWORK AND EDGE (NEX)
+
+NEX revenue was $1.51 billion, down 4 percent year-over-year, reflecting:
+- Weak demand in telecommunications infrastructure
+- Enterprise networking softness
+- Edge computing growth partially offsetting declines
+
+MOBILEYE
+
+Mobileye revenue was $485 million, down 8 percent year-over-year due to:
+- Inventory corrections at automotive OEM customers
+- China EV market competition
+- Autonomous driving investment continuing
+
+INTEL FOUNDRY
+
+Intel Foundry revenue was $4.35 billion (external plus internal), down 10 percent year-over-year.
+
+External foundry revenue declined as customers evaluate Intel process technology competitiveness.
+
+Process Technology Progress:
+- Intel 4: In production for Core Ultra processors
+- Intel 3: Ramping for next-generation products
+- Intel 18A: On track for 2025 production
+- Intel 18A represents critical milestone for external foundry competitiveness
+
+Foundry operating loss of $5.84 billion reflects significant investments in manufacturing capacity and advanced process development.
+
+RESTRUCTURING ACTIONS
+
+In Q3 2024, Intel announced significant restructuring to improve profitability:
+
+Workforce Reduction:
+- Announced reduction of over 15,000 employees (15 percent of workforce)
+- Expected to be substantially complete by end of 2025
+- Estimated annual cost savings of approximately $10 billion
+
+Restructuring Charges:
+- Q3 2024 charges of $2.83 billion including:
+  - Employee severance and benefits
+  - Asset impairments
+  - Facility closure costs
+
+Capital Expenditure Reduction:
+- Revised 2024 capital expenditure to approximately $25 billion (reduced from prior guidance)
+- Paused Germany Magdeburg fab construction
+- Delayed Poland and Malaysia expansion plans
+
+Dividend Suspension:
+- Suspended quarterly dividend starting Q4 2024
+- Preserves approximately $2 billion annually in cash
+
+Portfolio Actions Under Review:
+- Evaluating strategic alternatives for Intel Foundry
+- Considering options for Altera (programmable solutions)
+- Potential for separation or spin-off of business units
+
+FINANCIAL POSITION
+
+Cash and short-term investments: $24.1 billion (down from $39.0 billion at year-end 2023)
+Total debt: $52.0 billion
+Net debt position: $27.9 billion
+
+Q3 2024 Cash Flow:
+- Operating cash flow: $2.3 billion
+- Capital expenditures: $5.3 billion
+- Free cash flow: ($3.0 billion)
+
+GOVERNMENT SUPPORT
+
+CHIPS Act Support:
+- Preliminary award of up to $8.5 billion in direct funding
+- Up to $11 billion in loans available
+- Investment tax credit for manufacturing investments
+- Funding contingent on executing US manufacturing plans
+
+COMPETITIVE CHALLENGES
+
+Intel faces multiple competitive headwinds:
+
+PC Processors:
+- AMD Ryzen gaining share in notebook and desktop
+- Apple Silicon (M-series) eliminated Intel from Mac
+- Qualcomm Snapdragon X entering Windows laptops
+- ARM architecture competitive for efficiency-focused devices
+
+Server Processors:
+- AMD EPYC at 23-25 percent share and growing
+- ARM servers (AWS Graviton, Ampere Altra) expanding
+- Intel Xeon share erosion from over 90 percent to approximately 75 percent
+
+AI Accelerators:
+- NVIDIA dominant with CUDA ecosystem
+- AMD MI300X gaining enterprise and cloud traction
+- Intel Gaudi limited adoption
+- Custom silicon from hyperscalers
+
+Manufacturing:
+- TSMC technology leadership at 3nm and below
+- Intel 18A timing critical for competitiveness
+- Samsung foundry competitive alternative
+
+OUTLOOK
+
+Q4 2024 Guidance:
+- Revenue: $13.3 billion to $14.3 billion
+- Gross margin: Approximately 36 percent
+- Operating expenses: Reduced to approximately $4.1 billion (restructuring benefits)
+
+Strategic Priorities:
+1. Execute Intel 18A process technology on schedule
+2. Stabilize core PC and server processor businesses
+3. Complete workforce restructuring
+4. Evaluate strategic alternatives for business units
+5. Preserve cash and strengthen balance sheet

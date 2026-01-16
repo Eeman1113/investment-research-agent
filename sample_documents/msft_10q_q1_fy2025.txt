@@ -1,0 +1,262 @@
+MICROSOFT CORPORATION
+FORM 10-Q
+For the quarterly period ended September 30, 2024
+Commission File Number: 001-37845
+
+PART I - FINANCIAL INFORMATION
+Item 1. Financial Statements
+
+MICROSOFT CORPORATION
+CONSOLIDATED STATEMENTS OF INCOME
+(In millions, except per share amounts)
+(Unaudited)
+
+                                              Three Months Ended
+                                           Sep 30, 2024  Sep 30, 2023
+Revenue:
+  Product                                     $15,787       $13,666
+  Service and other                           $49,798       $42,851
+Total revenue                                 $65,585       $56,517
+Cost of revenue:
+  Product                                      $4,263        $3,740
+  Service and other                           $15,839       $13,829
+Total cost of revenue                         $20,102       $17,569
+Gross profit                                  $45,483       $38,948
+Gross margin                                    69.4%         68.9%
+
+Research and development                       $7,861        $7,167
+Sales and marketing                            $5,608        $5,327
+General and administrative                     $1,789        $1,705
+Total operating expenses                      $15,258       $14,199
+Operating income                              $30,225       $24,749
+Operating margin                                46.1%         43.8%
+Other income, net                                $239          $222
+Income before income taxes                    $30,464       $24,971
+Provision for income taxes                     $5,475        $4,478
+Net income                                    $24,989       $20,493
+
+Earnings per share:
+  Basic                                        $3.37         $2.76
+  Diluted                                      $3.30         $2.71
+
+Weighted average shares outstanding:
+  Basic                                        7,425         7,432
+  Diluted                                      7,574         7,567
+
+CONSOLIDATED BALANCE SHEETS
+(In millions)
+                                           Sep 30, 2024   Jun 30, 2024
+ASSETS
+Current assets:
+  Cash and cash equivalents                   $20,042       $18,315
+  Short-term investments                      $58,346       $57,228
+  Accounts receivable, net                    $54,831       $56,924
+  Inventories                                  $1,310          $971
+  Other current assets                        $21,643       $24,455
+Total current assets                         $156,172      $157,893
+
+Property and equipment, net                  $147,372      $135,591
+Operating lease right-of-use assets           $19,339       $18,728
+Equity investments                            $10,112        $9,879
+Goodwill                                     $119,420      $119,220
+Intangible assets, net                        $15,327       $17,107
+Other long-term assets                        $44,152       $43,397
+Total assets                                 $511,894      $501,815
+
+LIABILITIES AND STOCKHOLDERS EQUITY
+Current liabilities:
+  Accounts payable                            $21,407       $21,996
+  Current portion of long-term debt            $2,249        $2,249
+  Accrued compensation                         $8,666       $10,661
+  Short-term income taxes                      $5,765        $5,152
+  Short-term unearned revenue                 $52,890       $57,582
+  Other current liabilities                   $16,254       $17,202
+Total current liabilities                    $107,231      $114,842
+
+Long-term debt                                $39,856       $42,688
+Long-term income taxes                        $24,538       $26,069
+Long-term unearned revenue                     $2,870        $2,602
+Deferred income taxes                            $603          $473
+Operating lease liabilities                   $16,929       $16,311
+Other long-term liabilities                   $15,663       $14,984
+Total liabilities                            $207,690      $217,969
+
+Total stockholders equity                    $304,204      $283,846
+Total liabilities and stockholders equity    $511,894      $501,815
+
+REVENUE BY SEGMENT
+(In millions)
+                                           Three Months Ended
+                                        Sep 30, 2024  Sep 30, 2023  Change
+Productivity and Business Processes        $28,316       $18,592     +52%
+Intelligent Cloud                          $24,092       $24,259      -1%
+More Personal Computing                    $13,177       $13,666      -4%
+Total revenue                              $65,585       $56,517     +16%
+
+Note: Prior year included conforming revenue allocations.
+
+PRODUCTIVITY AND BUSINESS PROCESSES
+
+Revenue was $28.32 billion, up 12 percent year-over-year (up 13 percent in constant currency).
+
+Office Commercial products and cloud services: Revenue increased 13 percent driven by:
+- Office 365 Commercial revenue growth of 16 percent
+- Microsoft 365 Copilot adoption accelerating in enterprise
+- Seat growth across E3 and E5 tiers
+- Over 400 million paid Microsoft 365 seats
+
+Office Consumer products and cloud services: Revenue increased 5 percent driven by:
+- Microsoft 365 Consumer subscriber growth to 82.5 million
+- Copilot integration in consumer Office apps
+
+LinkedIn: Revenue increased 10 percent driven by:
+- Talent Solutions growth from AI-powered features
+- Marketing Solutions growth
+- Premium subscription growth
+- LinkedIn reached over 1 billion members
+
+Dynamics 365: Revenue increased 14 percent driven by:
+- Strong demand for Dynamics 365 cloud applications
+- Copilot for Dynamics 365 adoption
+- Customer service, sales, and finance modules growth
+
+INTELLIGENT CLOUD
+
+Revenue was $24.09 billion, up 20 percent year-over-year (up 21 percent in constant currency).
+
+Azure and other cloud services: Revenue increased 34 percent (35 percent in constant currency)
+- AI services contributed approximately 12 percentage points of Azure growth
+- Azure OpenAI Service usage tripled year-over-year
+- Over 60,000 Azure AI customers
+- GitHub Copilot subscribers exceeded 1.8 million
+
+Server products and cloud services: Revenue increased 2 percent driven by:
+- Continued cloud migration from on-premises
+- Hybrid cloud deployments
+- Enterprise agreements growth
+
+Enterprise and partner services: Revenue decreased 1 percent.
+
+NVIDIA GPU Investments and AI Infrastructure:
+
+Microsoft is the largest consumer of NVIDIA GPUs globally and has made substantial infrastructure investments:
+
+Capital Expenditure:
+- Q1 FY2025 capital expenditure: $20.0 billion
+- Majority allocated to cloud infrastructure, particularly AI
+- Full year FY2025 expected at approximately $80 billion or higher
+
+NVIDIA Partnership:
+- Multi-year, multi-billion dollar GPU procurement agreements
+- Early access to Blackwell architecture
+- H100 and H200 GPUs powering Azure AI services
+- Custom Azure infrastructure optimized for AI workloads
+
+Azure AI Infrastructure:
+- Over 60 data center regions with AI capabilities
+- Exclusive cloud hosting partnership with OpenAI
+- Azure confidential computing for sensitive AI workloads
+- Custom networking (FPGA-based) for distributed training
+
+Microsoft Custom Silicon:
+- Maia AI accelerator announced for Azure inference workloads
+- Cobalt ARM-based CPU for cloud efficiency
+- Complement to NVIDIA GPU deployments, not replacement
+
+OpenAI Partnership:
+- Exclusive cloud provider for OpenAI
+- Integration of GPT-4 and DALL-E across Microsoft products
+- Azure OpenAI Service for enterprise customers
+- Shared technology development and go-to-market
+
+MORE PERSONAL COMPUTING
+
+Revenue was $13.18 billion, up 17 percent year-over-year (including Activision acquisition impact).
+
+Windows: Revenue declined due to:
+- Windows OEM revenue decreased 2 percent on soft PC market
+- Windows Commercial products and cloud services increased 11 percent
+
+Gaming: Revenue increased 43 percent driven by:
+- Activision Blizzard King acquisition (completed October 2023)
+- Xbox content and services revenue grew 61 percent
+- Call of Duty franchise performance
+- Game Pass subscriber growth
+
+Search and news advertising: Revenue increased 18 percent driven by:
+- Bing market share gains with Copilot integration
+- Edge browser growth
+- AI-powered search experience differentiation
+
+Devices: Revenue decreased 17 percent due to:
+- Surface product portfolio transition
+- Lower Surface revenue year-over-year
+
+AI BUSINESS SUMMARY
+
+Microsoft AI revenue sources across segments:
+
+1. Azure AI Services (Intelligent Cloud):
+- Azure OpenAI Service
+- Azure Machine Learning
+- Cognitive Services
+- AI Infrastructure (GPU instances)
+- Approximately 12 percentage points contribution to Azure growth
+
+2. Microsoft 365 Copilot (Productivity):
+- Enterprise adoption accelerating
+- Over 400 million eligible seats
+- $30 per user per month pricing
+- Feature expansion across Word, Excel, PowerPoint, Outlook, Teams
+
+3. GitHub Copilot (Developer Tools):
+- Over 1.8 million paid subscribers
+- 55 percent of Fortune 500 using
+- GitHub Copilot Enterprise tier for organizations
+- $19-39 per user per month
+
+4. Dynamics 365 Copilot (Business Applications):
+- AI across CRM and ERP applications
+- Customer service automation
+- Sales intelligence and forecasting
+
+5. Security Copilot:
+- AI-powered security operations
+- Threat detection and response
+- Enterprise security market opportunity
+
+FINANCIAL POSITION AND CAPITAL ALLOCATION
+
+Cash and short-term investments: $78.4 billion
+Total debt: $42.1 billion
+Net cash: $36.3 billion
+
+Q1 FY2025 Cash Flow:
+- Operating cash flow: $34.2 billion
+- Capital expenditures: $20.0 billion (including finance leases)
+- Free cash flow: $19.3 billion (adjusted for principal payments)
+
+Capital Return:
+- Dividends paid: $5.6 billion
+- Share repurchases: $5.3 billion
+
+OUTLOOK
+
+Q2 FY2025 Guidance:
+- Revenue: $68.1 billion to $69.1 billion
+- Operating expenses: $16.4 billion to $16.5 billion
+
+Segment Outlook:
+- Productivity and Business Processes: $28.7 billion to $29.0 billion
+- Intelligent Cloud: $25.55 billion to $25.85 billion
+- More Personal Computing: $13.85 billion to $14.25 billion
+
+Azure Growth:
+- Azure revenue growth expected at 31-32 percent in constant currency
+- AI services contribution continuing to increase
+- Capacity constraints moderating as infrastructure scales
+
+Full Year FY2025:
+- Capital expenditure expected to increase from Q1 levels
+- Operating margin expansion expected despite CapEx growth
+- Continued aggressive AI investment prioritization

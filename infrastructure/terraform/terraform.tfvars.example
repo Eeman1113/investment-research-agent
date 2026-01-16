@@ -1,0 +1,29 @@
+# Example Terraform variables file
+# Copy to terraform.tfvars and customize
+
+aws_region     = "us-east-1"
+environment    = "dev"
+project_name   = "investment-research-agent"
+
+# Lambda Configuration
+lambda_memory  = 1024
+lambda_timeout = 300
+
+# Bedrock Models
+bedrock_model_id           = "anthropic.claude-3-sonnet-20240229-v1:0"
+bedrock_embedding_model_id = "amazon.titan-embed-text-v1"
+
+# Optional: NewsAPI key for enhanced news search
+# news_api_key = "your_newsapi_key"
+
+# Logging
+log_level = "INFO"
+
+# Optional: Enable API key authentication
+enable_api_key = false
+
+# Additional tags
+tags = {
+  Owner       = "your-name"
+  CostCenter  = "research"
+}
